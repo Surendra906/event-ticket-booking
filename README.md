@@ -96,7 +96,7 @@ The test setup refuses to run unless `DATABASE_URL` ends in `_test`, applies mig
 ![Events Discovery](docs/screenshots/events.png)
 
 ### My Bookings & Cancellation
-![My Bookings](docs/screenshots/Bookings.png)
+![My Bookings](docs/screenshots/bookings.png)
 
 ### Admin Event & Seat Management
 ![Admin Dashboard](docs/screenshots/admin.png)
