@@ -6,7 +6,8 @@
   "scripts": {
     "test": "jest --runInBand",
     "dev": "ts-node-dev --respawn src/server.ts",
-    "test:cov": "jest --runInBand --coverage"
+    "test:cov": "jest --runInBand --coverage",
+    "seed:admin": "ts-node src/seed/run.ts"
   },
   "keywords": [],
   "author": "",
