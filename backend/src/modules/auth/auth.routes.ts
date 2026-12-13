@@ -6,3 +6,4 @@ import { AuthService } from './auth.service';
 const controller = new AuthController(new AuthService(prisma));
 export const authRouter = Router();
 authRouter.post('/register', controller.register);
+authRouter.post('/login', controller.login);

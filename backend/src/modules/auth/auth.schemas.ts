@@ -1,6 +1,5 @@
 import { z } from 'zod';
 
-// Unknown keys (such as "role") are stripped by Zod, so a client can never set them.
 export const registerSchema = z.object({
   name: z.string().trim().min(1),
   email: z.string().trim().toLowerCase().email(),
@@ -8,3 +7,10 @@ export const registerSchema = z.object({
 });
 
 export type RegisterInput = z.infer<typeof registerSchema>;
+
+export const loginSchema = z.object({
+  email: z.string().trim().toLowerCase().email(),
+  password: z.string().min(1),
+});
+
+export type LoginInput = z.infer<typeof loginSchema>;
