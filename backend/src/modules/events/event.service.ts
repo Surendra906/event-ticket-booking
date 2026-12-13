@@ -3,6 +3,9 @@ import { AppError } from '../../errors/AppError';
 import { CreateEventInput, SearchEventsInput, UpdateEventInput } from './event.schemas';
 
 const prismaCode = (e: unknown) => (e instanceof Prisma.PrismaClientKnownRequestError ? e.code : undefined);
+const isFkRestrict = (e: unknown) =>
+  prismaCode(e) === 'P2003' ||
+  (e instanceof Error && (e.message.includes('23001') || e.message.includes('violates RESTRICT setting')));
 const notFound = () => new AppError(404, 'EVENT_NOT_FOUND', 'Event not found');
 const codeTaken = () => new AppError(409, 'EVENT_CODE_TAKEN', 'An event with this code already exists');
 
@@ -65,7 +68,7 @@ export class EventService {
       await this.db.event.delete({ where: { id } });
     } catch (e) {
       if (prismaCode(e) === 'P2025') throw notFound();
-      if (prismaCode(e) === 'P2003') {
+      if (isFkRestrict(e)) {
         throw new AppError(409, 'EVENT_HAS_BOOKINGS', 'Cannot delete an event that has bookings');
       }
       throw e;
