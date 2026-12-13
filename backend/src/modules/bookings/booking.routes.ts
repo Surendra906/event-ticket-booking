@@ -9,3 +9,4 @@ const controller = new BookingController(new BookingService(prisma));
 export const bookingRouter = Router();
 bookingRouter.post('/events/:id/book', requireAuth, controller.book);
 bookingRouter.get('/bookings/me', requireAuth, controller.mine);
+bookingRouter.post('/bookings/:id/cancel', requireAuth, controller.cancel);

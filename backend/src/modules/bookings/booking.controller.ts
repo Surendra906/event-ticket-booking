@@ -16,4 +16,8 @@ export class BookingController {
     const bookings = await this.service.listForUser(req.auth!.userId);
     res.json({ bookings: bookings.map(toBookingDto) });
   };
+    cancel = async (req: Request, res: Response): Promise<void> => {
+    const booking = await this.service.cancel(req.auth!.userId, String(req.params.id));
+    res.json({ booking: toBookingDto(booking) });
+  };
 }
