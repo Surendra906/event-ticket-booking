@@ -1,4 +1,21 @@
 @import "tailwindcss";
+
+html {
+  min-width: 320px;
+  background: #f8fafc;
+}
+
 body {
-  @apply bg-slate-50 text-slate-800 antialiased;
+  @apply min-h-screen bg-slate-50 text-slate-800 antialiased;
+  background-image:
+    radial-gradient(ellipse at 12% 0%, rgb(99 102 241 / 9%), transparent 34rem),
+    radial-gradient(ellipse at 92% 18%, rgb(14 165 233 / 6%), transparent 28rem);
+}
+
+::selection {
+  @apply bg-indigo-200 text-indigo-950;
+}
+
+:focus-visible {
+  @apply outline-2 outline-offset-2 outline-indigo-500;
 }

@@ -22,7 +22,7 @@ const toLocalInput = (iso: string) => {
 };
 
 const Field = ({ label, children }: { label: string; children: ReactNode }) => (
-  <label className="block text-xs font-medium text-slate-500">
+  <label className="block text-xs font-semibold text-slate-600">
     {label}
     <div className="mt-1">{children}</div>
   </label>
@@ -121,8 +121,12 @@ export default function AdminPage() {
 
   return (
     <div>
-      <div className="flex items-center justify-between">
-        <h1 className="text-2xl font-bold text-slate-900">Manage events</h1>
+      <div className="flex flex-wrap items-end justify-between gap-4 rounded-3xl bg-gradient-to-br from-slate-950 via-indigo-950 to-violet-900 px-6 py-6 text-white shadow-xl shadow-indigo-200/50 sm:px-8">
+        <div>
+          <span className="text-xs font-bold uppercase tracking-[0.18em] text-indigo-200">Workspace</span>
+          <h1 className="mt-1 text-3xl font-extrabold tracking-tight">Manage events</h1>
+          <p className="mt-1 text-sm text-indigo-100/75">Create and keep your event listings up to date.</p>
+        </div>
         <button className={btnPrimary} onClick={() => { setEditingId(null); setForm(blank); }}>
           + New event
         </button>
@@ -132,7 +136,7 @@ export default function AdminPage() {
       {error && <p className="mt-4 rounded-lg bg-rose-50 px-3 py-2 text-sm text-rose-700">{error}</p>}
 
       {form && (
-        <form onSubmit={submit} className="mt-5 grid gap-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:grid-cols-2 lg:grid-cols-3">
+        <form onSubmit={submit} className="mt-5 grid gap-4 rounded-2xl border border-white bg-white/90 p-5 shadow-lg shadow-slate-200/50 backdrop-blur sm:grid-cols-2 lg:grid-cols-3">
           <Field label="Event code"><input className={inputCls} required {...field('code')} /></Field>
           <Field label="Name"><input className={inputCls} required {...field('name')} /></Field>
           <Field label="Venue"><input className={inputCls} required {...field('venue')} /></Field>
@@ -155,14 +159,14 @@ export default function AdminPage() {
 
       <ul className="mt-6 space-y-3">
         {events.map((ev) => (
-          <li key={ev.id} className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+          <li key={ev.id} className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-white bg-white/90 p-4 shadow-lg shadow-slate-200/40 transition hover:-translate-y-0.5 hover:shadow-xl">
             <div>
               <p className="font-semibold text-slate-900">{ev.name} <span className="text-xs font-normal text-slate-400">{ev.code}</span></p>
               <p className="text-sm text-slate-500">{ev.venue} · {fmtDate(ev.startsAt)} · {money(ev.price)}</p>
               <p className="text-sm text-slate-600">{ev.seatsAvailable} seats available</p>
             </div>
             <div className="flex flex-wrap items-center gap-2">
-              <input className="w-20 rounded-lg border border-slate-300 px-2 py-2 text-sm" type="number" min={1} placeholder="Seats" value={seatInputs[ev.id] ?? ''} onChange={(e) => setSeatInputs((s) => ({ ...s, [ev.id]: e.target.value }))} />
+              <input className="w-20 rounded-xl border border-slate-200 bg-white px-2 py-2.5 text-sm outline-none focus:border-indigo-400 focus:ring-4 focus:ring-indigo-100" type="number" min={1} placeholder="Seats" value={seatInputs[ev.id] ?? ''} onChange={(e) => setSeatInputs((s) => ({ ...s, [ev.id]: e.target.value }))} />
               <button className={btnGhost} disabled={!seatInputs[ev.id]} onClick={() => addSeats(ev)}>Add seats</button>
               <button className={btnGhost} onClick={() => startEdit(ev)}>Edit</button>
               <button className={btnDanger} onClick={() => remove(ev)}>Delete</button>
