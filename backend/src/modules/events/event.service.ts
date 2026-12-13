@@ -1,18 +1,11 @@
 import { Event, Prisma, PrismaClient } from '@prisma/client';
 import { AppError } from '../../errors/AppError';
-import { CreateEventInput, UpdateEventInput } from './event.schema';
+import { CreateEventInput, SearchEventsInput, UpdateEventInput } from './event.schemas';
 
-const prismaCode = (e: unknown) =>
-  e instanceof Prisma.PrismaClientKnownRequestError ? e.code : undefined;
-const isEventHasBookingsError = (e: unknown) =>
-  prismaCode(e) === 'P2003' ||
-  (e instanceof Prisma.PrismaClientUnknownRequestError &&
-    /code:\s*["']23001["']/.test(e.message) &&
-    e.message.includes('Booking_eventId_fkey'));
+const prismaCode = (e: unknown) => (e instanceof Prisma.PrismaClientKnownRequestError ? e.code : undefined);
 const notFound = () => new AppError(404, 'EVENT_NOT_FOUND', 'Event not found');
 const codeTaken = () => new AppError(409, 'EVENT_CODE_TAKEN', 'An event with this code already exists');
 
-/** JSON shape: Prisma Decimal becomes a plain number. */
 export const toEventDto = (event: Event) => ({ ...event, price: Number(event.price) });
 
 export class EventService {
@@ -33,6 +26,19 @@ export class EventService {
     });
   }
 
+  search({ name, venue, category, from, to, minPrice, maxPrice }: SearchEventsInput) {
+    const where: Prisma.EventWhereInput = {
+      startsAt: from || to ? { gte: from, lte: to } : { gt: new Date() },
+      ...(name && { name: { contains: name, mode: 'insensitive' } }),
+      ...(venue && { venue: { contains: venue, mode: 'insensitive' } }),
+      ...(category && { category }),
+      ...((minPrice !== undefined || maxPrice !== undefined) && {
+        price: { gte: minPrice, lte: maxPrice },
+      }),
+    };
+    return this.db.event.findMany({ where, orderBy: { startsAt: 'asc' } });
+  }
+
   async update(id: string, input: UpdateEventInput) {
     try {
       return await this.db.event.update({ where: { id }, data: input });
@@ -43,13 +49,23 @@ export class EventService {
     }
   }
 
-  /** The FK (onDelete: Restrict) is the source of truth for "has bookings". */
+  async addSeats(id: string, seats: number) {
+    try {
+      return await this.db.event.update({
+        where: { id },
+        data: { seatsAvailable: { increment: seats } },
+      });
+    } catch (e) {
+      throw prismaCode(e) === 'P2025' ? notFound() : e;
+    }
+  }
+
   async remove(id: string) {
     try {
       await this.db.event.delete({ where: { id } });
     } catch (e) {
       if (prismaCode(e) === 'P2025') throw notFound();
-      if (isEventHasBookingsError(e)) {
+      if (prismaCode(e) === 'P2003') {
         throw new AppError(409, 'EVENT_HAS_BOOKINGS', 'Cannot delete an event that has bookings');
       }
       throw e;
