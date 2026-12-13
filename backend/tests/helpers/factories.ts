@@ -25,3 +25,18 @@ export async function createUser(overrides: UserOverrides = {}) {
   });
   return { user, password };
 }
+
+export async function createEvent(overrides: Partial<Prisma.EventUncheckedCreateInput> = {}) {
+  return prisma.event.create({
+    data: {
+      code: `EV-${Math.random().toString(36).slice(2, 8)}`,
+      name: 'Rock Night',
+      venue: 'Hitex Hall',
+      category: 'CONCERT',
+      startsAt: new Date(Date.now() + 7 * 24 * 60 * 60 * 1000),
+      price: 500,
+      seatsAvailable: 100,
+      ...overrides,
+    },
+  });
+}
