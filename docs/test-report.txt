@@ -1,0 +1,255 @@
+
+> backend@1.0.0 test:cov
+> jest --runInBand --coverage
+
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+◇ injected env (2) from .env.test
+Environment variables loaded from .env
+Prisma schema loaded from prisma\schema.prisma
+Datasource "db": PostgreSQL database "ticketing_test", schema "public" at "localhost:5432"
+
+1 migration found in prisma/migrations
+
+
+No pending migrations to apply.
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+PASS tests/integration/seedAdmin.test.ts (5.393 s)
+  ● Console
+
+    console.error
+      ◇ injected env (0) from .env.test
+
+    [0m [90m 6 |[39m assertTestDatabase(process[33m.[39menv[33m.[39m[33mDATABASE_URL[39m)[33m;[39m
+     [90m 7 |[39m[0m
+
+      at W (node_modules/dotenv/dist/index.cjs:6:151)
+      at Object.M [as configDotenv] (node_modules/dotenv/dist/index.cjs:6:1119)
+      at Object.Y [as config] (node_modules/dotenv/dist/index.cjs:6:1226)
+      at Object.<anonymous> (tests/setupEnv.ts:8:18)
+
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+PASS tests/integration/events.crud.test.ts
+  ● Console
+
+    console.error
+      ◇ injected env (0) from .env.test
+
+    [0m [90m 2 |[39m [36mimport[39m { assertTestDatabase } [36mfrom[39m [32m'./helpers/assertTestDatabase'[39m[33m;[39m
+     [90m 3 |[39m
+    [31m[1m>[22m[39m[90m 4 |[39m dotenv[33m.[39mconfig({ path[33m:[39m [32m'.env.test'[39m })[33m;[39m
+     [90m   |[39m        [31m[1m^[22m[39m
+     [90m 5 |[39m process[33m.[39menv[33m.[39m[33mNODE_ENV[39m [33m=[39m [32m'test'[39m[33m;[39m
+     [90m 6 |[39m assertTestDatabase(process[33m.[39menv[33m.[39m[33mDATABASE_URL[39m)[33m;[39m
+     [90m 7 |[39m[0m
+
+      at W (node_modules/dotenv/dist/index.cjs:6:151)
+      at Object.M [as configDotenv] (node_modules/dotenv/dist/index.cjs:6:1119)
+      at Object.Y [as config] (node_modules/dotenv/dist/index.cjs:6:1226)
+      at Object.<anonymous> (tests/setupEnv.ts:4:8)
+
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+PASS tests/integration/bookings.book.test.ts
+  ● Console
+
+    console.error
+      ◇ injected env (0) from .env.test
+
+    [0m [90m 2 |[39m [36mimport[39m { assertTestDatabase } [36mfrom[39m [32m'./helpers/assertTestDatabase'[39m[33m;[39m
+     [90m 3 |[39m
+    [31m[1m>[22m[39m[90m 4 |[39m dotenv[33m.[39mconfig({ path[33m:[39m [32m'.env.test'[39m })[33m;[39m
+     [90m   |[39m        [31m[1m^[22m[39m
+     [90m 5 |[39m process[33m.[39menv[33m.[39m[33mNODE_ENV[39m [33m=[39m [32m'test'[39m[33m;[39m
+     [90m 6 |[39m assertTestDatabase(process[33m.[39menv[33m.[39m[33mDATABASE_URL[39m)[33m;[39m
+     [90m 7 |[39m[0m
+
+      at W (node_modules/dotenv/dist/index.cjs:6:151)
+      at Object.M [as configDotenv] (node_modules/dotenv/dist/index.cjs:6:1119)
+      at Object.Y [as config] (node_modules/dotenv/dist/index.cjs:6:1226)
+      at Object.<anonymous> (tests/setupEnv.ts:4:8)
+
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+PASS tests/integration/events.search.test.ts
+  ● Console
+
+    console.error
+      ◇ injected env (0) from .env.test
+
+    [0m [90m 2 |[39m [36mimport[39m { assertTestDatabase } [36mfrom[39m [32m'./helpers/assertTestDatabase'[39m[33m;[39m
+     [90m 3 |[39m
+    [31m[1m>[22m[39m[90m 4 |[39m dotenv[33m.[39mconfig({ path[33m:[39m [32m'.env.test'[39m })[33m;[39m
+     [90m   |[39m        [31m[1m^[22m[39m
+     [90m 5 |[39m process[33m.[39menv[33m.[39m[33mNODE_ENV[39m [33m=[39m [32m'test'[39m[33m;[39m
+     [90m 6 |[39m assertTestDatabase(process[33m.[39menv[33m.[39m[33mDATABASE_URL[39m)[33m;[39m
+     [90m 7 |[39m[0m
+
+      at W (node_modules/dotenv/dist/index.cjs:6:151)
+      at Object.M [as configDotenv] (node_modules/dotenv/dist/index.cjs:6:1119)
+      at Object.Y [as config] (node_modules/dotenv/dist/index.cjs:6:1226)
+      at Object.<anonymous> (tests/setupEnv.ts:4:8)
+
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+PASS tests/integration/bookings.cancel.test.ts
+  ● Console
+
+    console.error
+      ◇ injected env (0) from .env.test
+
+    [0m [90m 2 |[39m [36mimport[39m { assertTestDatabase } [36mfrom[39m [32m'./helpers/assertTestDatabase'[39m[33m;[39m
+     [90m 3 |[39m
+    [31m[1m>[22m[39m[90m 4 |[39m dotenv[33m.[39mconfig({ path[33m:[39m [32m'.env.test'[39m })[33m;[39m
+     [90m   |[39m        [31m[1m^[22m[39m
+     [90m 5 |[39m process[33m.[39menv[33m.[39m[33mNODE_ENV[39m [33m=[39m [32m'test'[39m[33m;[39m
+     [90m 6 |[39m assertTestDatabase(process[33m.[39menv[33m.[39m[33mDATABASE_URL[39m)[33m;[39m
+     [90m 7 |[39m[0m
+
+      at W (node_modules/dotenv/dist/index.cjs:6:151)
+      at Object.M [as configDotenv] (node_modules/dotenv/dist/index.cjs:6:1119)
+      at Object.Y [as config] (node_modules/dotenv/dist/index.cjs:6:1226)
+      at Object.<anonymous> (tests/setupEnv.ts:4:8)
+
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+PASS tests/integration/auth.register.test.ts
+  ● Console
+
+    console.error
+      ◇ injected env (0) from .env.test
+
+    [0m [90m 2 |[39m [36mimport[39m { assertTestDatabase } [36mfrom[39m [32m'./helpers/assertTestDatabase'[39m[33m;[39m
+     [90m 3 |[39m
+    [31m[1m>[22m[39m[90m 4 |[39m dotenv[33m.[39mconfig({ path[33m:[39m [32m'.env.test'[39m })[33m;[39m
+     [90m   |[39m        [31m[1m^[22m[39m
+     [90m 5 |[39m process[33m.[39menv[33m.[39m[33mNODE_ENV[39m [33m=[39m [32m'test'[39m[33m;[39m
+     [90m 6 |[39m assertTestDatabase(process[33m.[39menv[33m.[39m[33mDATABASE_URL[39m)[33m;[39m
+     [90m 7 |[39m[0m
+
+      at W (node_modules/dotenv/dist/index.cjs:6:151)
+      at Object.M [as configDotenv] (node_modules/dotenv/dist/index.cjs:6:1119)
+      at Object.Y [as config] (node_modules/dotenv/dist/index.cjs:6:1226)
+      at Object.<anonymous> (tests/setupEnv.ts:4:8)
+
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+PASS tests/integration/events.add-seats.test.ts
+  ● Console
+
+    console.error
+      ◇ injected env (0) from .env.test
+
+    [0m [90m 2 |[39m [36mimport[39m { assertTestDatabase } [36mfrom[39m [32m'./helpers/assertTestDatabase'[39m[33m;[39m
+     [90m 3 |[39m
+    [31m[1m>[22m[39m[90m 4 |[39m dotenv[33m.[39mconfig({ path[33m:[39m [32m'.env.test'[39m })[33m;[39m
+     [90m   |[39m        [31m[1m^[22m[39m
+     [90m 5 |[39m process[33m.[39menv[33m.[39m[33mNODE_ENV[39m [33m=[39m [32m'test'[39m[33m;[39m
+     [90m 6 |[39m assertTestDatabase(process[33m.[39menv[33m.[39m[33mDATABASE_URL[39m)[33m;[39m
+     [90m 7 |[39m[0m
+
+      at W (node_modules/dotenv/dist/index.cjs:6:151)
+      at Object.M [as configDotenv] (node_modules/dotenv/dist/index.cjs:6:1119)
+      at Object.Y [as config] (node_modules/dotenv/dist/index.cjs:6:1226)
+      at Object.<anonymous> (tests/setupEnv.ts:4:8)
+
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+PASS tests/integration/auth.login.test.ts
+  ● Console
+
+    console.error
+      ◇ injected env (0) from .env.test
+
+    [0m [90m 2 |[39m [36mimport[39m { assertTestDatabase } [36mfrom[39m [32m'./helpers/assertTestDatabase'[39m[33m;[39m
+     [90m 3 |[39m
+    [31m[1m>[22m[39m[90m 4 |[39m dotenv[33m.[39mconfig({ path[33m:[39m [32m'.env.test'[39m })[33m;[39m
+     [90m   |[39m        [31m[1m^[22m[39m
+     [90m 5 |[39m process[33m.[39menv[33m.[39m[33mNODE_ENV[39m [33m=[39m [32m'test'[39m[33m;[39m
+     [90m 6 |[39m assertTestDatabase(process[33m.[39menv[33m.[39m[33mDATABASE_URL[39m)[33m;[39m
+     [90m 7 |[39m[0m
+
+      at W (node_modules/dotenv/dist/index.cjs:6:151)
+      at Object.M [as configDotenv] (node_modules/dotenv/dist/index.cjs:6:1119)
+      at Object.Y [as config] (node_modules/dotenv/dist/index.cjs:6:1226)
+      at Object.<anonymous> (tests/setupEnv.ts:4:8)
+
+ts-jest[config] (WARN) [94mmessage[0m[90m TS151002: [0mUsing hybrid module kind (Node16/18/Next) is only supported in "isolatedModules: true". Please set "isolatedModules: true" in your tsconfig.json. To disable this message, you can set "diagnostics.ignoreCodes" to include 151002 in your ts-jest config. See more at https://kulshekhar.github.io/ts-jest/docs/getting-started/options/diagnostics
+PASS tests/integration/bookings.me.test.ts
+  ● Console
+
+    console.error
+      ◇ injected env (0) from .env.test
+
+    [0m [90m 2 |[39m [36mimport[39m { assertTestDatabase } [36mfrom[39m [32m'./helpers/assertTestDatabase'[39m[33m;[39m
+     [90m 3 |[39m
+    [31m[1m>[22m[39m[90m 4 |[39m dotenv[33m.[39mconfig({ path[33m:[39m [32m'.env.test'[39m })[33m;[39m
+     [90m   |[39m        [31m[1m^[22m[39m
+     [90m 5 |[39m process[33m.[39menv[33m.[39m[33mNODE_ENV[39m [33m=[39m [32m'test'[39m[33m;[39m
+     [90m 6 |[39m assertTestDatabase(process[33m.[39menv[33m.[39m[33mDATABASE_URL[39m)[33m;[39m
+     [90m 7 |[39m[0m
+
+      at W (node_modules/dotenv/dist/index.cjs:6:151)
+      at Object.M [as configDotenv] (node_modules/dotenv/dist/index.cjs:6:1119)
+      at Object.Y [as config] (node_modules/dotenv/dist/index.cjs:6:1226)
+      at Object.<anonymous> (tests/setupEnv.ts:4:8)
+
+------------------------|---------|----------|---------|---------|-------------------
+File                    | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+------------------------|---------|----------|---------|---------|-------------------
+All files               |   97.61 |    89.87 |     100 |   97.85 |                   
+ src                    |     100 |      100 |     100 |     100 |                   
+  app.ts                |     100 |      100 |     100 |     100 |                   
+ src/config             |      80 |       50 |     100 |     100 |                   
+  env.ts                |      80 |       50 |     100 |     100 | 3                 
+ src/db                 |     100 |      100 |     100 |     100 |                   
+  prisma.ts             |     100 |      100 |     100 |     100 |                   
+ src/errors             |     100 |      100 |     100 |     100 |                   
+  AppError.ts           |     100 |      100 |     100 |     100 |                   
+ src/middleware         |   92.59 |     87.5 |     100 |      92 |                   
+  auth.ts               |     100 |      100 |     100 |     100 |                   
+  errorHandler.ts       |      75 |       50 |     100 |   71.42 | 10-11             
+ src/modules/auth       |   97.56 |       90 |     100 |   97.56 |                   
+  auth.controller.ts    |     100 |      100 |     100 |     100 |                   
+  auth.routes.ts        |     100 |      100 |     100 |     100 |                   
+  auth.schemas.ts       |     100 |      100 |     100 |     100 |                   
+  auth.service.ts       |   95.23 |       90 |     100 |   95.23 | 27                
+ src/modules/bookings   |     100 |      100 |     100 |     100 |                   
+  booking.controller.ts |     100 |      100 |     100 |     100 |                   
+  booking.routes.ts     |     100 |      100 |     100 |     100 |                   
+  booking.schema.ts     |     100 |      100 |     100 |     100 |                   
+  booking.service.ts    |     100 |      100 |     100 |     100 |                   
+ src/modules/events     |   97.64 |    86.48 |     100 |    97.4 |                   
+  event.controller.ts   |     100 |      100 |     100 |     100 |                   
+  event.routes.ts       |     100 |      100 |     100 |     100 |                   
+  event.schemas.ts      |     100 |      100 |     100 |     100 |                   
+  event.service.ts      |   94.73 |    83.87 |     100 |   93.33 | 51,74             
+ src/seed               |     100 |      100 |     100 |     100 |                   
+  seedAdmin.ts          |     100 |      100 |     100 |     100 |                   
+ src/validation         |     100 |      100 |     100 |     100 |                   
+  parseBody.ts          |     100 |      100 |     100 |     100 |                   
+------------------------|---------|----------|---------|---------|-------------------
+
+Test Suites: 9 passed, 9 total
+Tests:       90 passed, 90 total
+Snapshots:   0 total
+Time:        18.278 s
+Ran all test suites.
